@@ -1,0 +1,10 @@
+body {
+    background-color:antiquewhite;
+    color:red;
+    font-family: sans-serif ;
+}
+h1 {
+    background-color: goldenrod;
+    color: firebrick;
+    padding: 30px;
+}
